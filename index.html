@@ -4,14 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#1d1420">
-<title>buat my love, my world, my gula — 17 Tahun ♡</title>
+<title>Untuk Wulan — 17 Tahun ♡</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 :root{--pink:#f3a9c4;--rose:#d9789d;--ink:#563d4a;--night:#1d1420}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff7fa;color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
 button{font:inherit}
 .intro{position:fixed;inset:0;z-index:20;background:radial-gradient(ellipse at 50% 40%,#58384f,#1d1420 72%);display:grid;place-items:center;text-align:center;padding:24px}
-.intro-inner{max-width:520px;color:#fff}.envelope{width:150px;height:105px;margin:0 auto 30px;position:relative;background:#e9a8c1;border-radius:8px;box-shadow:0 15px 55px #0005;cursor:default;animation:bob 3s ease-in-out infinite}.envelope:before{content:"";position:absolute;inset:0;background:#f5c4d5;clip-path:polygon(0 0,50% 60%,100% 0);border-radius:8px 8px 0 0}.envelope:after{content:"♡";position:absolute;left:0;right:0;top:35px;color:#a44f75;font-size:27px}
+.intro-inner{max-width:520px;color:#fff} .envelope{width:190px;height:132px;margin:0 auto 30px;position:relative;filter:drop-shadow(0 17px 20px #0004);animation:bob 3s ease-in-out infinite;perspective:700px}
+.envelope-back{position:absolute;inset:0;background:linear-gradient(145deg,#f7d5e1,#d98eaa);border-radius:8px}
+.letter-peek{position:absolute;left:13px;right:13px;bottom:12px;height:105px;background:linear-gradient(#fffdfd,#f7e9ee);border-radius:5px 5px 2px 2px;box-shadow:0 0 8px #8d526633;transition:transform .8s ease;z-index:2}
+.letter-peek:before{content:"W";position:absolute;top:20px;left:0;right:0;font:italic 25px 'Playfair Display';color:#d17e9e}
+.envelope-front{position:absolute;inset:0;z-index:3;background:linear-gradient(145deg,#f5c2d3,#df9ab4);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);border-radius:8px}
+.envelope-front:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#d989a7aa,transparent 48%,#fff3)}
+.envelope-flap{position:absolute;left:0;right:0;top:0;height:75%;z-index:4;background:linear-gradient(155deg,#f9dce6,#e8a9c1);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform .75s ease;backface-visibility:hidden}
+.envelope-seal{position:absolute;z-index:5;left:50%;top:49%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#f8dce6,#bd6688 75%);color:#fff;font-size:18px;box-shadow:0 3px 7px #8e496655;transition:opacity .3s,transform .4s}
+.envelope.open .envelope-flap{transform:rotateX(180deg);z-index:1}
+.envelope.open .letter-peek{transform:translateY(-68px);transition-delay:.35s}
+.envelope.open .envelope-seal{opacity:0;transform:translate(-50%,-50%) scale(.4)}
 .intro h1{font:500 clamp(34px,8vw,54px) 'Playfair Display';margin:10px 0}.intro p{color:#e5c9d6;line-height:1.7;font-size:14px}
 .open-btn{margin-top:15px;border:1px solid #f0c3d5;background:#f7d9e5;color:#75465d;padding:14px 24px;border-radius:50px;cursor:pointer;box-shadow:0 8px 30px #0003}.open-btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
 @keyframes bob{50%{transform:translateY(-10px) rotate(1deg)}}
@@ -39,7 +49,7 @@ footer{text-align:center;padding:35px 20px 55px;color:#ad8b9a;font-size:11px;let
 <div class="intro" id="intro">
   <div class="intro-inner">
     <div class="eyebrow" style="color:#f4b9d0">ada sesuatu buat kamu</div>
-    <div class="envelope" aria-hidden="true"></div>
+    <div class="envelope" id="envelope" aria-hidden="true"><div class="envelope-back"></div><div class="letter-peek"></div><div class="envelope-front"></div><div class="envelope-flap"></div><div class="envelope-seal">♡</div></div>
     <h1 id="lockTitle">Tunggu sebentar,<br>Wulan ♡</h1>
     <p id="lockText">Hadiah kecil ini baru bisa dibuka tanggal 2 Januari 2027, tepat pukul 00.00 WIB.</p>
     <div class="countdown" aria-label="Hitung mundur">
@@ -56,19 +66,20 @@ footer{text-align:center;padding:35px 20px 55px;color:#ad8b9a;font-size:11px;let
 <main>
 <div class="hero"><span class="spark s1">✧</span><span class="spark s2">♡</span><span class="spark s3">✦</span><div>
 <div class="eyebrow">hari ini hari kamu</div>
-<h1>Selamat ulang tahun,<span class="name" id="typed">Wulan Safa</span></h1>
-<p class="sub">Wulan Safa Nurulia, sekarang kamu resmi 17 tahun. Aku bikin halaman kecil ini buat kamu. Semoga kamu suka, ya.</p>
+<h1>Selamat ulang tahun,<span class="name" id="typed">Safa</span></h1>
+<p class="sub">Safa, sekarang kamu resmi 17 tahun. Aku bikin halaman kecil ini khusus buat kamu. Semoga kamu suka, ya, sayang.</p>
 <div class="countdown"><div class="time"><b>17</b><small>TAHUN</small></div><div class="time"><b>02</b><small>JANUARI</small></div><div class="time"><b>♡</b><small>HARI KAMU</small></div></div>
 <button class="btn" onclick="openLetter()">Ada pesan buat kamu ♡</button><div class="scroll">GULIR KE BAWAH ↓</div></div></div>
 
-<section><div class="tag">dari aku</div><h2>Buat Wulan ♡</h2><div class="letter">
-<p>Hai, Wulan.</p>
-<p>Selamat ulang tahun yang ke-17! Semoga hari ini jadi hari yang menyenangkan buat kamu. Semoga kamu sehat terus, banyak ketemu hal baik, dan apa yang lagi kamu usahain bisa berjalan lancar.</p>
-<p>Makasih ya, udah hadir di hidup aku. Kita memang baru mulai bareng tanggal 20 Desember kemarin, jadi masih banyak hal yang pengin kita kenal dan lewatin sama-sama. Aku nggak mau janji yang muluk-muluk, tapi aku pengin terus belajar jadi orang yang bisa kamu andalkan.</p>
-<p>Maaf kalau sekarang kita belum bisa ngerayain ini bareng secara langsung. Walaupun cuma lewat layar, aku tetap pengin kamu tahu kalau hari ini penting buat aku juga, karena ini hari lahir seseorang yang berarti buat aku.</p>
-<p>Nikmatin hari ini, ya. Jangan terlalu mikirin hal-hal yang bikin capek dulu. Semoga umur 17 ini bawa banyak cerita seru, kesempatan baru, dan alasan buat kamu bahagia.</p>
-<p>Selamat ulang tahun, Wulan. Sekali lagi, semoga semua hal baik datang ke kamu. ♡</p>
-<div class="sign">— dari aku ♡</div>
+<section><div class="tag">dari aku</div><h2>Buat Sayang ♡</h2><div class="letter">
+<p>Hai, sayang. ♡</p>
+<p>Happy birthday yaa! Sekarang kamu udah 17 tahun. Semoga hari ini kamu seneng, banyak ketawa, dan dikelilingi orang-orang yang sayang sama kamu. Semoga kamu juga selalu sehat dan semua yang lagi kamu usahain bisa berjalan lancar.</p>
+<p>Aku mau bilang makasih karena udah hadir di hidup aku. Walaupun kita baru mulai bareng tanggal 20 Desember kemarin, aku seneng bisa kenal dan jalanin cerita ini sama kamu. Masih banyak hal yang pengin aku tahu tentang kamu dan banyak cerita yang semoga bisa kita lewatin bareng.</p>
+<p>Aku juga mau minta maaf, ya. Maaf kalau selama ini aku masih sering bikin masalah, bikin kamu kepikiran, atau malah bikin kamu sedih. Aku sadar aku masih banyak kurangnya dan kadang belum bisa bersikap dengan baik. Aku nggak mau cuma bilang maaf terus ngulangin hal yang sama. Aku bakal coba belajar dari kesalahan aku dan jadi lebih baik, pelan-pelan.</p>
+<p>Maaf juga karena ulang tahun kali ini kita belum bisa ngerayain langsung bareng-bareng. Pengen rasanya bisa ada di samping kamu, ngucapin langsung, dan ikut bikin hari ini lebih spesial. Tapi untuk sekarang, semoga website kecil ini bisa jadi pengganti peluk dari jauh dan bikin kamu senyum sedikit.</p>
+<p>Pokoknya nikmatin hari kamu, ya, Safa. Jangan lupa bahagia. Semoga umur 17 ini jadi awal dari banyak hal baik buat kamu. Aku seneng bisa jadi bagian kecil dari cerita kamu.</p>
+<p>Selamat ulang tahun, sayang. I love you. ♡</p>
+<div class="sign">— dari aku, yang masih terus belajar jadi lebih baik ♡</div>
 </div></section>
 
 <section><div class="tag">buat lagu teman baca</div><h2>Satu lagu buat kamu</h2><div class="music-card">
@@ -76,7 +87,7 @@ footer{text-align:center;padding:35px 20px 55px;color:#ad8b9a;font-size:11px;let
 <iframe class="music-frame" src="https://www.youtube-nocookie.com/embed/XezOkkUM--w?playsinline=1&rel=0" title="honeybee - Olivia Rodrigo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div></section>
 
-<section><div class="tag">meski belum bisa ketemu</div><h2>Jaraknya jauh, doanya dekat</h2><div class="distance"><div class="big">Nanti kita rayain bareng, ya.</div><p>Untuk sekarang, aku cuma bisa ngucapin lewat layar. Semoga kamu tetap bisa ngerasain kalau aku ikut senang di hari spesial kamu. Aku juga berharap suatu saat nanti kita bisa bikin kenangan ulang tahun secara langsung.</p><p style="margin-bottom:0;color:#ffd8e6">Jaga diri baik-baik, Wulan. ♡</p></div></section>
+<section><div class="tag">meski belum bisa ketemu</div><h2>Jaraknya jauh, doanya dekat</h2><div class="distance"><div class="big">Nanti kita rayain bareng, ya.</div><p>Untuk sekarang, aku cuma bisa ngucapin lewat layar. Semoga kamu tetap bisa ngerasain kalau aku ikut senang di hari spesial kamu. Aku juga berharap suatu saat nanti kita bisa bikin kenangan ulang tahun secara langsung.</p><p style="margin-bottom:0;color:#ffd8e6">Jaga diri baik-baik, sayang. ♡</p></div></section>
 
 <section><div class="tag">awal dari banyak cerita</div><h2>Perjalanan kecil kita</h2><div class="memories">
 <div class="memory"><div><div class="plus">♡</div><b>20 Desember 2026</b><small>Hari kita mulai bersama.</small></div></div>
@@ -84,8 +95,8 @@ footer{text-align:center;padding:35px 20px 55px;color:#ad8b9a;font-size:11px;let
 <div class="memory"><div><div class="plus">✧</div><b>Berikutnya...</b><small>Masih banyak cerita yang belum kita tulis.</small></div></div>
 </div></section>
 </main>
-<footer>DIBUAT KHUSUS BUAT WULAN ♡ · 02 JANUARI 2027</footer>
-<div id="modal" onclick="if(event.target===this)closeLetter()"><div class="modal-card"><span class="cake">🎂</span><div class="eyebrow">jangan lupa bikin harapan</div><h2>Selamat 17 tahun, Wulan!</h2><p>Semoga semua yang kamu harapkan pelan-pelan bisa tercapai. Hari ini hari kamu, jadi nikmatin setiap momennya. Happy birthday! ♡</p><button class="btn" onclick="closeLetter()">Aamiin ♡</button></div></div>
+<footer>DIBUAT KHUSUS BUAT SAFA ♡ · 02 JANUARI 2027</footer>
+<div id="modal" onclick="if(event.target===this)closeLetter()"><div class="modal-card"><span class="cake">🎂</span><div class="eyebrow">jangan lupa bikin harapan</div><h2>Selamat 17 tahun, sayang!</h2><p>Semoga semua yang kamu harapkan pelan-pelan bisa tercapai. Hari ini hari kamu, jadi nikmatin setiap momennya. Happy birthday! ♡</p><button class="btn" onclick="closeLetter()">Aamiin ♡</button></div></div>
 
 <script>
 const target = new Date('2027-01-02T00:00:00+07:00');
@@ -116,8 +127,15 @@ setInterval(tick,1000);
 let rainStarted=false;
 function openSite(){
   if(Date.now()<target.getTime()) return;
-  document.getElementById('intro').style.display='none';
-  startRain();
+  const btn=document.getElementById('openBtn');
+  if(btn.disabled) return;
+  btn.disabled=true;
+  btn.textContent='Membuka surat...';
+  document.getElementById('envelope').classList.add('open');
+  setTimeout(()=>{
+    document.getElementById('intro').style.display='none';
+    startRain();
+  },1450);
 }
 function startRain(){
   if(rainStarted)return;
